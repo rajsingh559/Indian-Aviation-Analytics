@@ -1,22 +1,29 @@
 # ✈️ Indian Aviation Analytics Dashboard
 
-An interactive Tableau project that analyzes India's domestic aviation industry through passenger traffic, airline performance, route analysis, operational efficiency, and reliability.
+An interactive data analytics project built using **Tableau Public** to explore India's domestic aviation industry through passenger traffic, airline performance, route analysis, operational efficiency, and reliability.
 
 ## 📊 Project Overview
 
-The **Indian Aviation Analytics Dashboard** provides a visual understanding of domestic aviation trends in India. It helps explore passenger demand, compare airline performance, identify busy routes, and analyze operational metrics.
+The Indian Aviation Analytics Dashboard provides insights into India's domestic aviation sector using data visualization and analytical techniques.
 
-The project contains **16 analytical worksheets, 4 KPI worksheets, and 3 interactive dashboards** built using Tableau.
+The project focuses on understanding passenger demand, comparing airline performance, identifying busy domestic routes, and analyzing operational metrics.
+
+The project includes:
+- 16 Analytical Worksheets
+- 4 KPI Worksheets
+- 3 Interactive Dashboards
+- Multiple aviation datasets from DGCA and Rajya Sabha reports
 
 ## 🎯 Project Objectives
 
-- Analyze passenger traffic across Indian airlines.
+- Analyze domestic passenger traffic across Indian airlines.
 - Identify the busiest domestic city routes.
-- Compare airline passenger traffic and market share.
-- Analyze passenger load factors.
+- Compare passenger traffic and airline market share.
+- Analyze passenger load factors across airlines.
 - Evaluate airline cancellations and on-time performance.
 - Explore aircraft utilization and aircraft kilometres.
 - Visualize passenger traffic distribution across Indian cities.
+- Present aviation insights through interactive dashboards.
 
 ## 🖥️ Interactive Dashboards
 
@@ -24,23 +31,24 @@ The project contains **16 analytical worksheets, 4 KPI worksheets, and 3 interac
 
 [View Dashboard 1 – Indian Aviation Overview](https://public.tableau.com/app/profile/raj.singh4693/viz/IndianAviationAnalyticsDashboard/1_01-IndianAviationOverview?publish=yes)
 
-Key highlights:
+**Key Highlights:**
 - Total passenger traffic
-- Unique airlines in dataset
+- Unique airlines in the dataset
 - Total unique city routes
 - Average passenger load factor
-- Monthly passenger traffic
+- Monthly passenger traffic trends
 - Top 10 busiest city routes
 - Passenger traffic by city
+- Airline performance comparison
 
 ### 2. Detailed Airline & Route Analysis
 
 [View Dashboard 2 – Detailed Airline & Route Analysis](https://public.tableau.com/app/profile/raj.singh4693/viz/IndianAviationAnalyticsDashboard/02-DetailedAirlineRouteAnalysis?publish=yes)
 
-Key highlights:
+**Key Highlights:**
 - Airline-wise passenger traffic
 - Airline passenger traffic share
-- Top 10 busiest routes
+- Top 10 busiest domestic routes
 - Passenger traffic distribution across cities
 - Airline on-time performance
 - Airline cancellation analysis
@@ -50,7 +58,7 @@ Key highlights:
 
 [View Dashboard 3 – Aviation Trends & Operational Efficiency](https://public.tableau.com/app/profile/raj.singh4693/viz/IndianAviationAnalyticsDashboard/03-AviationTrendsOperationalInsights?publish=yes)
 
-Key highlights:
+**Key Highlights:**
 - Passenger load factor by airline
 - Airline reliability comparison
 - Monthly passenger traffic trends
@@ -58,7 +66,7 @@ Key highlights:
 - Average aircraft utilization
 - Total aircraft kilometres
 
-## 📈 Key Performance Indicators
+## 📈 Key Performance Indicators (KPIs)
 
 | KPI | Value |
 |---|---:|
@@ -67,23 +75,64 @@ Key highlights:
 | Unique City Routes | 2,131 |
 | Average Passenger Load Factor | 70.02 |
 
-*Note: Airline count includes historical airline names present in the dataset, not only currently operating airlines.*
+*Note: The unique airline count includes historical airline names present in the dataset and does not represent only currently operating airlines.*
+
+## 🧹 Data Collection & Preparation
+
+The project uses aviation datasets and information extracted from DGCA and Rajya Sabha reports.
+
+Data preparation activities included:
+
+- Collecting aviation datasets in CSV and PDF formats.
+- Extracting relevant information from aviation reports.
+- Cleaning airline and city-route datasets.
+- Preparing separate datasets for passenger traffic, cancellations, on-time performance, and passenger load factor.
+- Removing aggregate records where necessary to avoid double counting.
+- Organizing datasets for Tableau analysis and visualization.
+
+## 📂 Dataset Description
+
+| Dataset | Description |
+|---|---|
+| `carrier.csv` | Airline information |
+| `city.csv` | City information |
+| `carrier_scheduled_domestic_clean.csv` | Cleaned scheduled domestic airline data |
+| `city_routes_clean.csv` | Cleaned domestic city-route data |
+| `dgca_otp_dec_2025.csv` | December 2025 on-time performance |
+| `dgca_cancellations_dec_2025.csv` | December 2025 airline cancellations |
+| `dgca_passenger_load_factor_2025.csv` | Passenger load factor data |
+| `dgca_airline_monthly_2025.csv` | Monthly airline statistics |
+| `rajya_sabha_monthly_passengers_2024_25.csv` | Monthly passenger statistics from Rajya Sabha report |
+
+## 📊 Analytical Worksheets
+
+The project contains 16 analytical worksheets covering:
+
+1. Total Passengers by Airline
+2. Monthly Passenger Trend
+3. Passenger Load Factor by Airline
+4. Airline Cancellation Analysis
+5. Airline On-Time Performance Comparison
+6. Top 10 Busiest City Routes in India
+7. Passenger Traffic by City
+8. Passenger Traffic Comparison by Airline
+9. Airline-wise Passenger Traffic Share (%)
+10. Airline Reliability Comparison
+11. Airline On-Time Performance – December 2025
+12. Airport Coverage by Airline
+13. Monthly Passenger Traffic Trend
+14. Average Passenger Load Factor by Airline
+15. Average Aircraft Utilization by Airline
+16. Total Aircraft Kilometres by Airline
+
+Additionally, 4 KPI worksheets were created for the dashboard overview.
 
 ## 🛠️ Tools & Technologies
 
-- Tableau Public – Data visualization and interactive dashboards
-- CSV / Excel – Dataset storage and preparation
-- Data Analysis – Passenger traffic and airline performance analysis
-
-## 📁 Datasets
-
-The project uses aviation datasets covering:
-
-- Scheduled domestic airline traffic
-- Domestic city routes
-- DGCA airline cancellation statistics
-- DGCA on-time performance statistics
-- Passenger load factor and operational metrics
+- **Tableau Public:** Interactive dashboards and data visualization
+- **CSV / Excel:** Dataset storage and preparation
+- **Python / Pandas:** Data cleaning and preparation
+- **PDF Reports:** DGCA and Rajya Sabha data sources
 
 ## 🔍 Important Data Limitations
 
@@ -91,46 +140,53 @@ The project uses aviation datasets covering:
 - Cancellation data represents a December 2025 snapshot.
 - Historical airline names may appear in the passenger dataset.
 - Dataset coverage varies across different aviation metrics.
+- Passenger load factor values and calculations should be interpreted according to their respective source datasets.
 
-## 📂 Project Structure
+## 📁 Project Structure
 
 ```text
 Indian-Aviation-Analytics/
 │
 ├── README.md
 │
-├── dashboards/
-│   ├── Indian_Aviation_Analytics.twbx
-│   ├── Indian_Aviation_Analytics_2nd.twbx
-│   └── Indian_Aviation_Analytics_03.twbx
+├── Indian_Aviation_Analytics_Dashboard_03.twbx
+├── Indian_Aviation_Analytics_2nd.twbx
+├── Indian Aviation Analytics Dashboard.twbx
 │
-├── datasets/
-│   ├── carrier_scheduled_domestic_clean.csv
-│   ├── city_routes_clean.csv
-│   ├── dgca_cancellations_dec_2025.csv
-│   └── dgca_otp_dec_2025.csv
+├── DGCA_Report.pdf
+├── Rajya_Sabha_Report.pdf
 │
-└── screenshots/
-    ├── dashboard_1.png
-    ├── dashboard_2.png
-    └── dashboard_3.png
+├── carrier.csv
+├── city.csv
+├── carrier_scheduled_domestic_clean.csv
+├── city_routes_clean.csv
+│
+├── dgca_otp_dec_2025.csv
+├── dgca_cancellations_dec_2025.csv
+├── dgca_passenger_load_factor_2025.csv
+├── dgca_airline_monthly_2025.csv
+├── rajya_sabha_monthly_passengers_2024_25.csv
+│
+├── indian_airlines_pdf_extracted_datasets.zip
+└── PDF_extraction_notes.txt
 ```
 
-*The folder structure above is the suggested GitHub organization.*
+## 🚀 How to Explore the Project
 
-## 🚀 How to Explore
-
-1. Open any Tableau Public dashboard link above.
-2. Explore the charts and visualizations.
+1. Open any of the three Tableau Public dashboard links.
+2. Explore the interactive charts and visualizations.
 3. Use airline filters to compare different airlines.
 4. Analyze passenger traffic, routes, and operational performance.
+5. Explore the different dashboard sections for aviation insights.
 
 ## 👨‍💻 Author
 
 **Raj Singh**
 
-GitHub: https://github.com/rajsingh559
+GitHub: [raj singh559](https://github.com/rajsingh559)
+
+Project Repository: [Indian Aviation Analytics](https://github.com/rajsingh559/Indian-Aviation-Analytics)
 
 ---
 
-⭐ If you find this project useful, consider giving the repository a star!
+⭐ If you find this project useful, consider giving this repository a star!
