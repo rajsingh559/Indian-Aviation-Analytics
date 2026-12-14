@@ -1,0 +1,17 @@
+Indian Airlines Tableau Project – extracted PDF tables
+
+Files:
+- rajya_sabha_monthly_passengers_2024_25.csv: Annexure-I, Rajya Sabha report page 3.
+- dgca_airline_monthly_2025.csv: DGCA domestic airline market share table, page 3.
+- dgca_passenger_load_factor_2025.csv: DGCA load-factor table, page 16.
+- dgca_cancellations_dec_2025.csv: DGCA cancellation-rate chart, page 2.
+- dgca_otp_dec_2025.csv: DGCA six-metro OTP chart, page 6.
+
+Important notes:
+- Passenger values in the DGCA monthly file are in lakhs.
+- Rajya Sabha passenger values are raw passenger counts.
+- Rajya Sabha FY 2024-25 table includes historic airline names/operations (e.g. AIX Connect, AirAsia, Vistara, Flybig). Do not assume these are separate currently operating brands.
+- Blank/missing values are preserved as missing, not converted to zero.
+- OTP is only for the six metro airports and only the airlines shown in the DGCA report.
+- Cancellation and OTP datasets are December 2025 snapshots, not annual averages.
+- Check airline labels and totals before combining datasets; different sources use different grouping conventions.
